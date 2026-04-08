@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.seokihyeon.codex-obsidian-exporter</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/usr/bin/python3</string>
+      <string>/Users/seokihyeon/Desktop/Workspace/codex_obsidian_exporter/exporter.py</string>
+      <string>--once</string>
+      <string>--vault-root</string>
+      <string>__VAULT_ROOT__</string>
+      <string>--write-raw-archive</string>
+      <string>--days-back</string>
+      <string>3</string>
+      <string>--idle-seconds</string>
+      <string>180</string>
+    </array>
+
+    <key>StartInterval</key>
+    <integer>45</integer>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/codex-obsidian-exporter.stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/codex-obsidian-exporter.stderr.log</string>
+  </dict>
+</plist>
+
